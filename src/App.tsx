@@ -8,6 +8,7 @@ import { WhyChooseUs } from './components/WhyChooseUs';
 import { AboutSection } from './components/AboutSection';
 import { EnquiryForm } from './components/EnquiryForm';
 import { TestimonialsSection } from './components/TestimonialsSection';
+import { GallerySection } from './components/GallerySection';
 import { ContactPage } from './components/ContactPage';
 import { CartDrawer } from './components/CartDrawer';
 import { CheckoutModal } from './components/CheckoutModal';
@@ -16,8 +17,8 @@ import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { PolicyModal } from './components/PolicyModal';
 import { Footer } from './components/Footer';
 import { AdminDashboard } from './components/AdminDashboard';
-import { Product, Testimonial, ProductCategory } from './types';
-import { INITIAL_PRODUCTS, INITIAL_TESTIMONIALS } from './data/initialData';
+import { Product, Testimonial, ProductCategory, GalleryItem } from './types';
+import { INITIAL_PRODUCTS, INITIAL_TESTIMONIALS, INITIAL_GALLERY } from './data/initialData';
 
 export function AppContent() {
   const [activeView, setActiveView] = useState<string>('home');
@@ -27,6 +28,7 @@ export function AppContent() {
   // Data state
   const [products, setProducts] = useState<Product[]>(INITIAL_PRODUCTS);
   const [testimonials, setTestimonials] = useState<Testimonial[]>(INITIAL_TESTIMONIALS);
+  const [gallery, setGallery] = useState<GalleryItem[]>(INITIAL_GALLERY);
   
   // Modals state
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
@@ -62,9 +64,25 @@ export function AppContent() {
     }
   };
 
+  // Load gallery from backend
+  const loadGallery = async () => {
+    try {
+      const res = await fetch('/api/gallery');
+      if (res.ok) {
+        const data = await res.json();
+        if (data.gallery && Array.isArray(data.gallery) && data.gallery.length > 0) {
+          setGallery(data.gallery);
+        }
+      }
+    } catch (err) {
+      console.warn('Backend gallery fetch fallback to defaults', err);
+    }
+  };
+
   useEffect(() => {
     loadProducts();
     loadTestimonials();
+    loadGallery();
   }, []);
 
   const handleSelectCategoryFromHeroOrNav = (cat: ProductCategory | string) => {
@@ -92,7 +110,9 @@ export function AppContent() {
     return (
       <AdminDashboard
         products={products}
+        gallery={gallery}
         onRefreshProducts={loadProducts}
+        onRefreshGallery={loadGallery}
         onExitAdmin={() => setActiveView('home')}
       />
     );
@@ -151,6 +171,8 @@ export function AppContent() {
               <EnquiryForm products={products} />
             </div>
           </div>
+        ) : activeView === 'gallery' ? (
+          <GallerySection items={gallery} />
         ) : (
           /* Default: Home View with all curated sections */
           <div>
@@ -171,6 +193,8 @@ export function AppContent() {
               searchQuery={searchQuery}
               setSearchQuery={setSearchQuery}
             />
+
+            <GallerySection items={gallery} />
 
             <WhyChooseUs />
 

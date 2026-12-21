@@ -19,7 +19,7 @@ export const CategoriesSection: React.FC<CategoriesSectionProps> = ({ onSelectCa
     {
       name: 'Sneakers',
       tagline: 'Tactical Camo & Studded Street Kicks',
-      image: '/src/assets/images/product_camo_sneakers_1794482685363.jpg',
+      image: 'https://i.imgur.com/7RebnKi.png',
       count: 'Urban Streetwear',
       flyerHighlight: 'Camo patterns & studded finishes'
     },

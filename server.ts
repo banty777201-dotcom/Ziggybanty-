@@ -21,6 +21,7 @@ const PRODUCTS_FILE = path.join(DATA_DIR, 'products.json');
 const ENQUIRIES_FILE = path.join(DATA_DIR, 'enquiries.json');
 const ORDERS_FILE = path.join(DATA_DIR, 'orders.json');
 const TESTIMONIALS_FILE = path.join(DATA_DIR, 'testimonials.json');
+const GALLERY_FILE = path.join(DATA_DIR, 'gallery.json');
 
 function readJsonFile<T>(filePath: string, fallback: T): T {
   try {
@@ -57,7 +58,7 @@ const DEFAULT_PRODUCTS = [
       'Impact-absorbing athletic sole unit',
       'Padded ankle collar for all-day comfort'
     ],
-    image: '/src/assets/images/product_camo_sneakers_1794482685363.jpg',
+    image: 'https://i.imgur.com/7RebnKi.png',
     inStock: true,
     stockCount: 14,
     isFeatured: true,
@@ -158,10 +159,10 @@ const DEFAULT_PRODUCTS = [
       'Vulcanized anti-abrasion rubber cupsole',
       'Breathable textile lining'
     ],
-    image: '/src/assets/images/product_camo_sneakers_1794482685363.jpg',
+    image: 'https://i.imgur.com/EhtMcLx.png',
     inStock: true,
     stockCount: 8,
-    isFeatured: false,
+    isFeatured: true,
     sizes: ['EU 40', 'EU 41', 'EU 42', 'EU 43', 'EU 44'],
     createdAt: '2026-03-06T15:00:00Z'
   },
@@ -240,11 +241,65 @@ const DEFAULT_TESTIMONIALS = [
   }
 ];
 
+const DEFAULT_GALLERY = [
+  {
+    id: 'gal-001',
+    title: 'Mesh-Strap Diver Wristwatch',
+    category: 'Accessories',
+    image: 'https://i.imgur.com/DHSRHmz.png',
+    caption: 'Classic dark-dial timepiece paired with a sleek metallic mesh bracelet.',
+    createdAt: '2026-12-21T08:40:00Z'
+  },
+  {
+    id: 'gal-002',
+    title: 'Camo Tactical Studded Runner',
+    category: 'Sneakers',
+    image: 'https://i.imgur.com/7RebnKi.png',
+    caption: 'Signature streetwear silhouette from the Ziggybanty sneakers collection.',
+    createdAt: '2026-11-13T09:15:00Z'
+  },
+  {
+    id: 'gal-003',
+    title: 'Shadow High-Top Sneaker',
+    category: 'Sneakers',
+    image: 'https://i.imgur.com/EhtMcLx.png',
+    caption: 'Statement high-top style built for bold everyday presence.',
+    createdAt: '2026-11-13T09:48:00Z'
+  },
+  {
+    id: 'gal-004',
+    title: 'Cognac Brogue Oxford Shoes',
+    category: 'Shoes',
+    image: '/src/assets/images/product_brown_shoes_1794482686193.jpg',
+    caption: 'Burnished brown brogues with crisp perforation detailing.',
+    createdAt: '2026-03-02T11:00:00Z'
+  },
+  {
+    id: 'gal-005',
+    title: 'Black & Green Signature Bomber',
+    category: 'Fashion Wears',
+    image: '/src/assets/images/product_fashion_wear_1794482687120.jpg',
+    caption: 'Tailored streetwear outerwear with Ziggybanty green trim accents.',
+    createdAt: '2026-03-03T12:00:00Z'
+  },
+  {
+    id: 'gal-006',
+    title: 'Noir Duffle & Or Blanc Fragrance',
+    category: 'Bags & Perfumes',
+    image: '/src/assets/images/product_bag_perfume_1794482686882.jpg',
+    caption: 'Textured travel carry paired with golden extrait de parfum.',
+    createdAt: '2026-03-04T13:00:00Z'
+  }
+];
+
 if (!fs.existsSync(PRODUCTS_FILE)) {
   writeJsonFile(PRODUCTS_FILE, DEFAULT_PRODUCTS);
 }
 if (!fs.existsSync(TESTIMONIALS_FILE)) {
   writeJsonFile(TESTIMONIALS_FILE, DEFAULT_TESTIMONIALS);
+}
+if (!fs.existsSync(GALLERY_FILE)) {
+  writeJsonFile(GALLERY_FILE, DEFAULT_GALLERY);
 }
 if (!fs.existsSync(ENQUIRIES_FILE)) {
   writeJsonFile(ENQUIRIES_FILE, []);
@@ -558,6 +613,56 @@ app.delete('/api/testimonials/:id', (req: Request, res: Response) => {
   testimonials = testimonials.filter((t: any) => t.id !== id);
   writeJsonFile(TESTIMONIALS_FILE, testimonials);
   res.json({ success: true, message: 'Testimonial removed' });
+});
+
+// Gallery API
+app.get('/api/gallery', (_req: Request, res: Response) => {
+  const gallery = readJsonFile<any[]>(GALLERY_FILE, DEFAULT_GALLERY);
+  res.json({ success: true, gallery });
+});
+
+app.post('/api/gallery', (req: Request, res: Response) => {
+  const { title, category, image, caption } = req.body;
+  if (!title || !image) {
+    res.status(400).json({ error: 'Title and image URL are required.' });
+    return;
+  }
+
+  let normalizedImage = String(image).trim();
+  const imgurMatch = normalizedImage.match(/^https?:\/\/(?:www\.)?imgur\.com\/([a-zA-Z0-9]+)(?:\.(png|jpe?g|webp|gif))?$/i);
+  if (imgurMatch && imgurMatch[1] !== 'undefined') {
+    const ext = imgurMatch[2] || 'png';
+    normalizedImage = `https://i.imgur.com/${imgurMatch[1]}.${ext}`;
+  }
+
+  const gallery = readJsonFile<any[]>(GALLERY_FILE, DEFAULT_GALLERY);
+  const newItem = {
+    id: 'gal-' + Date.now(),
+    title: String(title).trim(),
+    category: String(category || 'Accessories').trim(),
+    image: normalizedImage,
+    caption: String(caption || '').trim(),
+    createdAt: new Date().toISOString()
+  };
+
+  gallery.unshift(newItem);
+  writeJsonFile(GALLERY_FILE, gallery);
+  res.status(201).json({ success: true, item: newItem });
+});
+
+app.delete('/api/gallery/:id', (req: Request, res: Response) => {
+  const { id } = req.params;
+  let gallery = readJsonFile<any[]>(GALLERY_FILE, DEFAULT_GALLERY);
+  const initialLength = gallery.length;
+  gallery = gallery.filter((g: any) => g.id !== id);
+
+  if (gallery.length === initialLength) {
+    res.status(404).json({ error: 'Gallery item not found' });
+    return;
+  }
+
+  writeJsonFile(GALLERY_FILE, gallery);
+  res.json({ success: true, message: 'Gallery item removed' });
 });
 
 // Admin Auth API (simple secure PIN check: ziggy2026)

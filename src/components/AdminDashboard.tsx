@@ -17,20 +17,25 @@ import {
   DollarSign,
   Phone,
   Mail,
-  X
+  X,
+  Image as ImageIcon
 } from 'lucide-react';
-import { Product, Order, Enquiry, Testimonial, ProductCategory } from '../types';
+import { Product, Order, Enquiry, Testimonial, ProductCategory, GalleryItem } from '../types';
 import { BUSINESS_INFO } from '../data/initialData';
 
 interface AdminDashboardProps {
   products: Product[];
+  gallery: GalleryItem[];
   onRefreshProducts: () => void;
+  onRefreshGallery: () => void;
   onExitAdmin: () => void;
 }
 
 export const AdminDashboard: React.FC<AdminDashboardProps> = ({
   products,
+  gallery,
   onRefreshProducts,
+  onRefreshGallery,
   onExitAdmin
 }) => {
   const [isAuthenticated, setIsAuthenticated] = useState<boolean>(() => {
@@ -38,13 +43,22 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
   });
   const [passwordInput, setPasswordInput] = useState('');
   const [authError, setAuthError] = useState('');
-  const [activeTab, setActiveTab] = useState<'products' | 'orders' | 'enquiries' | 'testimonials'>('products');
+  const [activeTab, setActiveTab] = useState<'products' | 'orders' | 'enquiries' | 'gallery' | 'testimonials'>('products');
 
   // Backend state
   const [orders, setOrders] = useState<Order[]>([]);
   const [enquiries, setEnquiries] = useState<Enquiry[]>([]);
   const [testimonials, setTestimonials] = useState<Testimonial[]>([]);
   const [loading, setLoading] = useState(false);
+
+  // Gallery add form state
+  const [galleryForm, setGalleryForm] = useState({
+    title: '',
+    category: 'Accessories',
+    image: '',
+    caption: ''
+  });
+  const [galleryError, setGalleryError] = useState('');
 
   // Product modal states
   const [isProductModalOpen, setIsProductModalOpen] = useState(false);
@@ -57,7 +71,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
     stockCount: 10,
     inStock: true,
     description: '',
-    image: '/src/assets/images/product_camo_sneakers_1794482685363.jpg',
+    image: 'https://i.imgur.com/7RebnKi.png',
     sizesText: 'EU 40, EU 41, EU 42, EU 43, EU 44',
     isFeatured: false
   });
@@ -131,7 +145,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
       stockCount: 10,
       inStock: true,
       description: '',
-      image: '/src/assets/images/product_camo_sneakers_1794482685363.jpg',
+      image: 'https://i.imgur.com/7RebnKi.png',
       sizesText: 'EU 40, EU 41, EU 42, EU 43, EU 44',
       isFeatured: false
     });
@@ -234,6 +248,43 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
       setEnquiries(prev => prev.map(e => (e.id === enquiryId ? { ...e, status: newStatus as any } : e)));
     } catch (err) {
       alert('Error updating enquiry');
+    }
+  };
+
+  // Gallery CRUD
+  const handleAddGalleryItem = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setGalleryError('');
+    if (!galleryForm.title.trim() || !galleryForm.image.trim()) {
+      setGalleryError('Please provide both a title and an image URL.');
+      return;
+    }
+
+    try {
+      const res = await fetch('/api/gallery', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(galleryForm)
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setGalleryError(data.error || 'Could not add gallery photo.');
+        return;
+      }
+      setGalleryForm({ title: '', category: 'Accessories', image: '', caption: '' });
+      onRefreshGallery();
+    } catch (err) {
+      setGalleryError('Network error while adding gallery item.');
+    }
+  };
+
+  const handleDeleteGalleryItem = async (id: string) => {
+    if (!window.confirm('Remove this photo from the gallery?')) return;
+    try {
+      await fetch(`/api/gallery/${id}`, { method: 'DELETE' });
+      onRefreshGallery();
+    } catch (err) {
+      alert('Error removing gallery photo');
     }
   };
 
@@ -429,6 +480,16 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           >
             <Inbox className="w-4 h-4" />
             <span>Customer Enquiries ({enquiries.length})</span>
+          </button>
+
+          <button
+            onClick={() => setActiveTab('gallery')}
+            className={`px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider transition-colors flex items-center gap-2 shrink-0 ${
+              activeTab === 'gallery' ? 'bg-[#70DC32] text-black' : 'bg-zinc-900 text-zinc-400 hover:text-white'
+            }`}
+          >
+            <ImageIcon className="w-4 h-4" />
+            <span>Gallery ({gallery.length})</span>
           </button>
 
           <button
@@ -737,7 +798,103 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           </div>
         )}
 
-        {/* TAB 4: TESTIMONIALS */}
+        {/* TAB 4: GALLERY */}
+        {activeTab === 'gallery' && (
+          <div className="space-y-6">
+            <div>
+              <h2 className="font-display text-xl font-bold text-white">Storefront Gallery</h2>
+              <p className="text-xs text-zinc-400">Add or remove photos displayed in the Ziggybanty Gallery section.</p>
+            </div>
+
+            <form
+              onSubmit={handleAddGalleryItem}
+              className="bg-zinc-900 border border-zinc-800 rounded-xl p-5 space-y-4 text-xs"
+            >
+              <div className="font-bold text-white uppercase tracking-wider">Add Gallery Photo</div>
+              {galleryError && (
+                <div className="p-2.5 rounded bg-red-950/60 border border-red-800 text-red-300">
+                  {galleryError}
+                </div>
+              )}
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <input
+                  type="text"
+                  placeholder="Title (e.g. Classic Wristwatch)"
+                  value={galleryForm.title}
+                  onChange={e => setGalleryForm({ ...galleryForm, title: e.target.value })}
+                  className="px-3 py-2 rounded bg-black border border-zinc-700 text-white focus:ring-1 focus:ring-[#70DC32]"
+                  required
+                />
+                <select
+                  value={galleryForm.category}
+                  onChange={e => setGalleryForm({ ...galleryForm, category: e.target.value })}
+                  className="px-3 py-2 rounded bg-black border border-zinc-700 text-white focus:ring-1 focus:ring-[#70DC32]"
+                >
+                  <option value="Accessories">Accessories</option>
+                  <option value="Sneakers">Sneakers</option>
+                  <option value="Shoes">Shoes</option>
+                  <option value="Fashion Wears">Fashion Wears</option>
+                  <option value="Bags & Perfumes">Bags & Perfumes</option>
+                </select>
+                <input
+                  type="text"
+                  placeholder="Image URL (e.g. https://i.imgur.com/...)"
+                  value={galleryForm.image}
+                  onChange={e => setGalleryForm({ ...galleryForm, image: e.target.value })}
+                  className="px-3 py-2 rounded bg-black border border-zinc-700 text-white font-mono text-[11px] focus:ring-1 focus:ring-[#70DC32]"
+                  required
+                />
+              </div>
+              <div className="flex flex-col sm:flex-row gap-3">
+                <input
+                  type="text"
+                  placeholder="Short caption (optional)"
+                  value={galleryForm.caption}
+                  onChange={e => setGalleryForm({ ...galleryForm, caption: e.target.value })}
+                  className="flex-1 px-3 py-2 rounded bg-black border border-zinc-700 text-white focus:ring-1 focus:ring-[#70DC32]"
+                />
+                <button
+                  type="submit"
+                  className="inline-flex items-center justify-center gap-1.5 px-5 py-2 rounded-lg bg-[#70DC32] hover:bg-[#62c928] text-black font-extrabold uppercase tracking-wider cursor-pointer"
+                >
+                  <Plus className="w-4 h-4" />
+                  <span>Add Photo</span>
+                </button>
+              </div>
+            </form>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {gallery.map(item => (
+                <div key={item.id} className="bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden flex flex-col">
+                  <div className="aspect-square bg-black overflow-hidden">
+                    <img
+                      src={item.image}
+                      alt={item.title}
+                      referrerPolicy="no-referrer"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div className="p-4 flex items-start justify-between gap-2">
+                    <div className="min-w-0">
+                      <div className="text-[11px] text-[#70DC32] font-semibold">{item.category}</div>
+                      <div className="font-bold text-white text-sm truncate">{item.title}</div>
+                      <div className="text-xs text-zinc-400 line-clamp-2 mt-0.5">{item.caption}</div>
+                    </div>
+                    <button
+                      onClick={() => handleDeleteGalleryItem(item.id)}
+                      className="p-1.5 rounded hover:bg-red-950 text-red-400 hover:text-red-300 shrink-0 cursor-pointer"
+                      title="Delete Photo"
+                    >
+                      <Trash2 className="w-4 h-4" />
+                    </button>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* TAB 5: TESTIMONIALS */}
         {activeTab === 'testimonials' && (
           <div className="space-y-6">
             <div>
@@ -858,10 +1015,17 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   <span>Presets:</span>
                   <button
                     type="button"
-                    onClick={() => setProductForm({ ...productForm, image: '/src/assets/images/product_camo_sneakers_1794482685363.jpg' })}
+                    onClick={() => setProductForm({ ...productForm, image: 'https://i.imgur.com/7RebnKi.png' })}
                     className="text-[#70DC32] hover:underline"
                   >
-                    Sneakers
+                    Sneakers 1
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setProductForm({ ...productForm, image: 'https://i.imgur.com/EhtMcLx.png' })}
+                    className="text-[#70DC32] hover:underline"
+                  >
+                    Sneakers 2
                   </button>
                   <button
                     type="button"

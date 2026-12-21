@@ -120,6 +120,14 @@ export const Footer: React.FC<FooterProps> = ({ onNavClick, onCategoryClick }) =
               </li>
               <li>
                 <button
+                  onClick={() => onNavClick('gallery')}
+                  className="hover:text-[#70DC32] transition-colors cursor-pointer"
+                >
+                  Gallery
+                </button>
+              </li>
+              <li>
+                <button
                   onClick={() => onNavClick('about')}
                   className="hover:text-[#70DC32] transition-colors cursor-pointer"
                 >

@@ -72,3 +72,12 @@ export interface Testimonial {
   date: string;
   verifiedBuyer: boolean;
 }
+
+export interface GalleryItem {
+  id: string;
+  title: string;
+  category: string;
+  image: string;
+  caption: string;
+  createdAt: string;
+}
