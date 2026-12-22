@@ -325,9 +325,6 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 className="w-full px-4 py-3 rounded-lg bg-black border border-zinc-700 text-white placeholder:text-zinc-600 focus:outline-none focus:ring-2 focus:ring-[#70DC32]"
                 autoFocus
               />
-              <p className="text-[11px] text-zinc-500 mt-1.5">
-                Default Access Password: <code className="text-[#70DC32] font-mono">ziggy2026</code>
-              </p>
             </div>
 
             <button
