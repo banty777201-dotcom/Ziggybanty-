@@ -12,7 +12,7 @@ import { GallerySection } from './components/GallerySection';
 import { ContactPage } from './components/ContactPage';
 import { CartDrawer } from './components/CartDrawer';
 import { CheckoutModal } from './components/CheckoutModal';
-import { ProductDetailModal } from './components/ProductDetailModal';
+import { ProductDetailPage } from './components/ProductDetailPage';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { PolicyModal } from './components/PolicyModal';
 import { Footer } from './components/Footer';
@@ -30,8 +30,9 @@ export function AppContent() {
   const [testimonials, setTestimonials] = useState<Testimonial[]>(INITIAL_TESTIMONIALS);
   const [gallery, setGallery] = useState<GalleryItem[]>(INITIAL_GALLERY);
   
-  // Modals state
+  // Page & Modal state
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
+  const [previousView, setPreviousView] = useState<string>('shop');
   const [policyType, setPolicyType] = useState<'privacy' | 'terms' | null>(null);
 
   // Load products from backend
@@ -106,6 +107,30 @@ export function AppContent() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const handleViewProduct = (product: Product) => {
+    if (activeView !== 'product') {
+      setPreviousView(activeView);
+    }
+    setSelectedProduct(product);
+    setActiveView('product');
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  };
+
+  const handleOpenGalleryItem = (item: GalleryItem): boolean => {
+    const matched = products.find(p => p.image === item.image);
+    if (matched) {
+      handleViewProduct(matched);
+      return true;
+    }
+    return false;
+  };
+
+  const handleBackFromProduct = () => {
+    setSelectedProduct(null);
+    setActiveView(previousView || 'shop');
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  };
+
   if (activeView === 'admin') {
     return (
       <AdminDashboard
@@ -136,7 +161,15 @@ export function AppContent() {
 
       {/* Main View Router */}
       <main className="flex-1">
-        {activeView === 'contact' ? (
+        {activeView === 'product' && selectedProduct ? (
+          <ProductDetailPage
+            product={selectedProduct}
+            allProducts={products}
+            onBack={handleBackFromProduct}
+            onSelectProduct={handleViewProduct}
+            onSelectCategory={cat => handleSelectCategoryFromHeroOrNav(cat)}
+          />
+        ) : activeView === 'contact' ? (
           <ContactPage products={products} />
         ) : activeView === 'about' ? (
           <div>
@@ -152,7 +185,7 @@ export function AppContent() {
               products={products}
               selectedCategory={selectedCategory}
               onCategoryChange={setSelectedCategory}
-              onViewProduct={setSelectedProduct}
+              onViewProduct={handleViewProduct}
               searchQuery={searchQuery}
               setSearchQuery={setSearchQuery}
             />
@@ -163,7 +196,7 @@ export function AppContent() {
               products={products}
               selectedCategory={selectedCategory}
               onCategoryChange={setSelectedCategory}
-              onViewProduct={setSelectedProduct}
+              onViewProduct={handleViewProduct}
               searchQuery={searchQuery}
               setSearchQuery={setSearchQuery}
             />
@@ -172,7 +205,7 @@ export function AppContent() {
             </div>
           </div>
         ) : activeView === 'gallery' ? (
-          <GallerySection items={gallery} />
+          <GallerySection items={gallery} onOpenProduct={handleOpenGalleryItem} />
         ) : (
           /* Default: Home View with all curated sections */
           <div>
@@ -189,12 +222,12 @@ export function AppContent() {
               products={products}
               selectedCategory={selectedCategory}
               onCategoryChange={setSelectedCategory}
-              onViewProduct={setSelectedProduct}
+              onViewProduct={handleViewProduct}
               searchQuery={searchQuery}
               setSearchQuery={setSearchQuery}
             />
 
-            <GallerySection items={gallery} />
+            <GallerySection items={gallery} onOpenProduct={handleOpenGalleryItem} />
 
             <WhyChooseUs />
 
@@ -232,10 +265,6 @@ export function AppContent() {
       {/* Global Modals & Floating Elements */}
       <CartDrawer />
       <CheckoutModal />
-      <ProductDetailModal
-        product={selectedProduct}
-        onClose={() => setSelectedProduct(null)}
-      />
       <PolicyModal
         type={policyType}
         onClose={() => setPolicyType(null)}

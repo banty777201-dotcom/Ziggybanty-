@@ -206,11 +206,11 @@ export const FeaturedCollection: React.FC<FeaturedCollectionProps> = ({
                       )}
                     </div>
 
-                    {/* Quick View Floating Action */}
+                    {/* View Details Hover Affordance */}
                     <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-2">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-white text-black text-xs font-bold uppercase tracking-wider shadow-lg">
                         <Eye className="w-3.5 h-3.5" />
-                        Quick View
+                        View Details
                       </span>
                     </div>
                   </div>

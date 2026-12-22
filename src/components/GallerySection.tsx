@@ -5,6 +5,7 @@ import { BUSINESS_INFO } from '../data/initialData';
 
 interface GallerySectionProps {
   items: GalleryItem[];
+  onOpenProduct?: (item: GalleryItem) => boolean;
 }
 
 const isVideoItem = (item: GalleryItem): boolean =>
@@ -13,7 +14,7 @@ const isVideoItem = (item: GalleryItem): boolean =>
 const formatNaira = (amount: number): string =>
   `₦${amount.toLocaleString('en-NG')}`;
 
-export const GallerySection: React.FC<GallerySectionProps> = ({ items }) => {
+export const GallerySection: React.FC<GallerySectionProps> = ({ items, onOpenProduct }) => {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const [failedMedia, setFailedMedia] = useState<Record<string, boolean>>({});
@@ -124,7 +125,10 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ items }) => {
                 <button
                   key={item.id}
                   type="button"
-                  onClick={() => setActiveIndex(idx)}
+                  onClick={() => {
+                    if (onOpenProduct && onOpenProduct(item)) return;
+                    setActiveIndex(idx);
+                  }}
                   onMouseEnter={e => {
                     if (!isVideo) return;
                     const vid = e.currentTarget.querySelector('video');
@@ -220,17 +224,17 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ items }) => {
         )}
       </div>
 
-      {/* Lightbox Modal */}
+      {/* Lightbox Modal (for lookbook videos/photos without a separate product page) */}
       {activeItem && activeIndex !== null && (
         <div
-          className="fixed inset-0 z-50 bg-black/90 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6"
+          className="fixed inset-0 z-50 bg-black/90 backdrop-blur-sm overflow-y-auto flex items-start sm:items-center justify-center p-4 sm:p-6"
           role="dialog"
           aria-modal="true"
           aria-label={activeItem.title}
         >
           <div className="fixed inset-0" onClick={() => setActiveIndex(null)} />
 
-          <div className="relative z-10 max-w-4xl w-full bg-zinc-950 border border-zinc-800 rounded-2xl overflow-hidden shadow-2xl grid grid-cols-1 md:grid-cols-12">
+          <div className="relative z-10 max-w-4xl w-full bg-zinc-950 border border-zinc-800 rounded-2xl overflow-hidden shadow-2xl grid grid-cols-1 md:grid-cols-12 my-auto">
             {/* Close Button */}
             <button
               type="button"
@@ -242,7 +246,7 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ items }) => {
             </button>
 
             {/* Media Preview */}
-            <div className="md:col-span-7 relative bg-black flex items-center justify-center min-h-[300px] sm:min-h-[420px]">
+            <div className="md:col-span-7 relative bg-black flex items-center justify-center min-h-[240px] sm:min-h-[360px]">
               {failedMedia[activeItem.id] ? (
                 <div className="flex flex-col items-center justify-center text-zinc-500 p-8 text-center">
                   <ImageOff className="w-10 h-10 mb-2" />
@@ -255,14 +259,14 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ items }) => {
                   controls
                   autoPlay
                   playsInline
-                  className="max-h-[75vh] w-full object-contain bg-black"
+                  className="max-h-[65vh] w-full object-contain bg-black"
                 />
               ) : (
                 <img
                   src={activeItem.image}
                   alt={activeItem.title}
                   referrerPolicy="no-referrer"
-                  className="max-h-[75vh] w-full object-contain"
+                  className="max-h-[65vh] w-full object-contain"
                 />
               )}
 
