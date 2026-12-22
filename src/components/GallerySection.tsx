@@ -10,6 +10,9 @@ interface GallerySectionProps {
 const isVideoItem = (item: GalleryItem): boolean =>
   item.mediaType === 'video' || /\.(mp4|webm|mov)(\?|$)/i.test(item.image);
 
+const formatNaira = (amount: number): string =>
+  `₦${amount.toLocaleString('en-NG')}`;
+
 export const GallerySection: React.FC<GallerySectionProps> = ({ items }) => {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
@@ -191,10 +194,17 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ items }) => {
 
                   {/* Clean Metadata Footer (Zero-pill discipline) */}
                   <div className="p-4 flex flex-col gap-1">
-                    <div className="flex items-center gap-2 text-xs text-zinc-400">
-                      <span className="text-[#70DC32] font-medium">{item.category}</span>
-                      <span aria-hidden="true">·</span>
-                      <span className="truncate">{isVideo ? 'Video Clip' : 'Ziggybanty Collection'}</span>
+                    <div className="flex items-center justify-between gap-2 text-xs text-zinc-400">
+                      <div className="flex items-center gap-2 min-w-0">
+                        <span className="text-[#70DC32] font-medium shrink-0">{item.category}</span>
+                        <span aria-hidden="true">·</span>
+                        <span className="truncate">{isVideo ? 'Video Clip' : 'For Sale'}</span>
+                      </div>
+                      {typeof item.price === 'number' && (
+                        <span className="font-mono font-bold text-white tabular-nums shrink-0">
+                          {formatNaira(item.price)}
+                        </span>
+                      )}
                     </div>
                     <h3 className="font-display text-sm font-bold text-white group-hover:text-[#70DC32] transition-colors truncate">
                       {item.title}
@@ -292,6 +302,12 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ items }) => {
                 <h3 className="font-display text-2xl font-black text-white leading-tight">
                   {activeItem.title}
                 </h3>
+
+                {typeof activeItem.price === 'number' && (
+                  <div className="font-mono text-2xl font-extrabold text-[#70DC32] tabular-nums">
+                    {formatNaira(activeItem.price)}
+                  </div>
+                )}
 
                 <p className="text-sm text-zinc-300 leading-relaxed">
                   {activeItem.caption}

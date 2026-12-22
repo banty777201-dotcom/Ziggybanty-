@@ -5,6 +5,7 @@
     "category": "Shoes",
     "image": "/assets/aistudio/IMG-20261220-WA0064_73c9b729.jpg",
     "mediaType": "image",
+    "price": 68000,
     "caption": "Polished dark brown leather moccasin-stitched loafers resting on a sturdy black sole.",
     "createdAt": "2026-12-21T19:39:00Z"
   },
@@ -14,6 +15,7 @@
     "category": "Shoes",
     "image": "/assets/aistudio/IMG-20261220-WA0065_1659bbf7.jpg",
     "mediaType": "image",
+    "price": 75000,
     "caption": "Refined burgundy-brown smooth leather dress penny loafers with a low stacked heel and tan interior.",
     "createdAt": "2026-12-21T19:38:00Z"
   },
@@ -23,6 +25,7 @@
     "category": "Shoes",
     "image": "/assets/aistudio/IMG-20261220-WA0067_dc1e89c3.jpg",
     "mediaType": "image",
+    "price": 65000,
     "caption": "Soft slate grey suede casual loafers finished with contrast stitching and a light beige sole.",
     "createdAt": "2026-12-21T19:37:00Z"
   },
@@ -32,6 +35,7 @@
     "category": "Shoes",
     "image": "/assets/aistudio/IMG-20261220-WA0074_6472144a.jpg",
     "mediaType": "image",
+    "price": 66000,
     "caption": "Rich chocolate brown suede penny loafers accented with white hand-stitching and crisp white sole.",
     "createdAt": "2026-12-21T19:36:00Z"
   },
@@ -41,6 +45,7 @@
     "category": "Shoes",
     "image": "/assets/aistudio/IMG-20261220-WA0073_8d6a62f5.jpg",
     "mediaType": "image",
+    "price": 68000,
     "caption": "Clean off-white suede loafers topped with gold-tone metal bar hardware and a warm beige sole.",
     "createdAt": "2026-12-21T19:35:00Z"
   },
@@ -50,6 +55,7 @@
     "category": "Shoes",
     "image": "/assets/aistudio/IMG-20261220-WA0083_3daaaf4f.jpg",
     "mediaType": "image",
+    "price": 70000,
     "caption": "Two-tone navy and sand suede loafers trimmed in cognac brown with silver-tone horsebit detailing.",
     "createdAt": "2026-12-21T19:34:00Z"
   },
@@ -59,6 +65,7 @@
     "category": "Shoes",
     "image": "/assets/aistudio/IMG-20261220-WA0068_7b65467f.jpg",
     "mediaType": "image",
+    "price": 66000,
     "caption": "Bold deep red suede slip-on penny loafers paired with contrast white soles.",
     "createdAt": "2026-12-21T19:33:00Z"
   },
@@ -68,6 +75,7 @@
     "category": "Shoes",
     "image": "/assets/aistudio/IMG-20261220-WA0069_d1b545b3.jpg",
     "mediaType": "image",
+    "price": 70000,
     "caption": "Charcoal slate and rust-brown suede loafers with silver-tone metal bit accent on a beige sole.",
     "createdAt": "2026-12-21T19:32:00Z"
   },
@@ -77,6 +85,7 @@
     "category": "Shoes",
     "image": "/assets/aistudio/IMG-20261220-WA0082_1114b20a.jpg",
     "mediaType": "image",
+    "price": 66000,
     "caption": "Deep forest green suede penny loafers finished with white moccasin stitching and crisp white soles.",
     "createdAt": "2026-12-21T19:31:00Z"
   },
@@ -86,6 +95,7 @@
     "category": "Sneakers",
     "image": "/assets/aistudio/IMG-20261220-WA0012_9be998be.jpg",
     "mediaType": "image",
+    "price": 56000,
     "caption": "Black and red tartan high-top canvas sneakers featuring a pyramid-studded fold-over tongue flap.",
     "createdAt": "2026-12-21T19:30:00Z"
   },
@@ -95,6 +105,7 @@
     "category": "Sneakers",
     "image": "/assets/aistudio/IMG-20261219-WA0221_02079ce1.jpg",
     "mediaType": "image",
+    "price": 52000,
     "caption": "Classic black textured canvas high-top sneakers styled with oversized white woven rope laces.",
     "createdAt": "2026-12-21T19:29:00Z"
   },
@@ -104,6 +115,7 @@
     "category": "Fashion Wears",
     "image": "/assets/aistudio/IMG-20261123-WA0032_801825aa.jpg",
     "mediaType": "image",
+    "price": 32000,
     "caption": "Relaxed straight-leg trousers in solid black and natural cream with contrast brown waistband and cords.",
     "createdAt": "2026-12-21T19:28:00Z"
   },
@@ -113,6 +125,7 @@
     "category": "Fashion Wears",
     "image": "/assets/aistudio/IMG-20261206-WA0077_648f100c.jpg",
     "mediaType": "image",
+    "price": 38000,
     "caption": "Clean ribbed v-neck long-sleeve knit sweaters available in white, dark brown, taupe, and black.",
     "createdAt": "2026-12-21T19:27:00Z"
   },
@@ -122,6 +135,7 @@
     "category": "Fashion Wears",
     "image": "/assets/aistudio/IMG-20261212-WA0181_50501f17.jpg",
     "mediaType": "image",
+    "price": 22000,
     "caption": "Solid everyday boxy crew-neck t-shirts in forest green, white, sand, black, cream, navy, and brown.",
     "createdAt": "2026-12-21T19:26:00Z"
   },
@@ -131,6 +145,7 @@
     "category": "Fashion Wears",
     "image": "/assets/aistudio/IMG-20261204-WA0369_a570732d.jpg",
     "mediaType": "image",
+    "price": 36000,
     "caption": "Full flat-lay lineup of straight-leg denim spanning white, black, acid olive, washed charcoal, indigo, light blue, and mid-blue.",
     "createdAt": "2026-12-21T19:25:00Z"
   },
@@ -140,6 +155,7 @@
     "category": "Fashion Wears",
     "image": "/assets/aistudio/IMG-20261219-WA0013_89165065.jpg",
     "mediaType": "image",
+    "price": 35000,
     "caption": "Structured long-sleeve shirts in cream and dark charcoal detailed with contrast whipstitch pocket trim.",
     "createdAt": "2026-12-21T19:24:00Z"
   },
@@ -149,6 +165,7 @@
     "category": "Fashion Wears",
     "image": "/assets/aistudio/IMG-20261220-WA0052_452d37f1.jpg",
     "mediaType": "image",
+    "price": 48000,
     "caption": "Washed black flared denim jeans featuring gold-tone embroidered artwork along the leg and raw frayed hems.",
     "createdAt": "2026-12-21T19:23:00Z"
   },
@@ -158,6 +175,7 @@
     "category": "Fashion Wears",
     "image": "/assets/aistudio/IMG-20261220-WA0095_01b56ace.jpg",
     "mediaType": "image",
+    "price": 34000,
     "caption": "Oversized teal green graphic crewneck sweatshirt styled with a black rose-embroidered baseball cap.",
     "createdAt": "2026-12-21T19:22:00Z"
   },
@@ -167,6 +185,7 @@
     "category": "Fashion Wears",
     "image": "/assets/aistudio/IMG-20261204-WA0399_4e69668b.jpg",
     "mediaType": "image",
+    "price": 36000,
     "caption": "Seven-wash stack of crisp straight-cut denim jeans in white, black, muted olive, charcoal, indigo, and blue washes.",
     "createdAt": "2026-12-21T19:21:00Z"
   },
@@ -176,6 +195,7 @@
     "category": "Fashion Wears",
     "image": "/assets/aistudio/IMG-20261219-WA0225_e721ef8b.jpg",
     "mediaType": "image",
+    "price": 30000,
     "caption": "Lightweight black long-sleeve knitwear printed with a detailed monochrome heraldic crest graphic.",
     "createdAt": "2026-12-21T19:20:00Z"
   },

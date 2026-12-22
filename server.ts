@@ -205,6 +205,406 @@ const DEFAULT_PRODUCTS = [
     isFeatured: false,
     sizes: ['100ml Bottle'],
     createdAt: '2026-03-08T17:00:00Z'
+  },
+  {
+    id: 'zb-prod-009',
+    name: 'Dark Brown Smooth Leather Slip-On Loafers',
+    category: 'Shoes',
+    price: 68000,
+    originalPrice: 76000,
+    description: 'Polished dark brown smooth leather slip-on loafers with hand-finished moccasin stitching and a durable black outsole for smart-casual comfort.',
+    details: [
+      'Smooth dark brown leather upper',
+      'Classic moccasin apron stitching',
+      'Cushioned inner footbed for all-day wear',
+      'Low-profile black rubber sole unit'
+    ],
+    image: '/assets/aistudio/IMG-20261220-WA0064_73c9b729.jpg',
+    inStock: true,
+    stockCount: 10,
+    isFeatured: true,
+    sizes: ['EU 40', 'EU 41', 'EU 42', 'EU 43', 'EU 44', 'EU 45'],
+    createdAt: '2026-12-21T19:39:00Z'
+  },
+  {
+    id: 'zb-prod-010',
+    name: 'Burgundy-Brown Leather Penny Loafers',
+    category: 'Shoes',
+    price: 75000,
+    originalPrice: 85000,
+    description: 'Refined burgundy-brown smooth leather penny loafers designed with a classic saddle strap, tan interior lining, and stacked low heel.',
+    details: [
+      'Rich burgundy-brown polished leather finish',
+      'Traditional penny saddle strap detailing',
+      'Breathable tan interior lining',
+      'Low stacked heel with sleek sole profile'
+    ],
+    image: '/assets/aistudio/IMG-20261220-WA0065_1659bbf7.jpg',
+    inStock: true,
+    stockCount: 8,
+    isFeatured: true,
+    sizes: ['EU 40', 'EU 41', 'EU 42', 'EU 43', 'EU 44', 'EU 45'],
+    createdAt: '2026-12-21T19:38:00Z'
+  },
+  {
+    id: 'zb-prod-011',
+    name: 'Slate Grey Suede Slip-On Loafers',
+    category: 'Shoes',
+    price: 65000,
+    originalPrice: 74000,
+    description: 'Soft slate grey suede casual slip-on loafers pairing clean moccasin stitching with a cushioned light beige rubber sole.',
+    details: [
+      'Soft brushed slate grey suede upper',
+      'Contrast stitched vamp construction',
+      'Tan lined interior for comfort',
+      'Lightweight beige casual sole'
+    ],
+    image: '/assets/aistudio/IMG-20261220-WA0067_dc1e89c3.jpg',
+    inStock: true,
+    stockCount: 12,
+    isFeatured: true,
+    sizes: ['EU 40', 'EU 41', 'EU 42', 'EU 43', 'EU 44', 'EU 45'],
+    createdAt: '2026-12-21T19:37:00Z'
+  },
+  {
+    id: 'zb-prod-012',
+    name: 'Chocolate Brown Suede Penny Loafers',
+    category: 'Shoes',
+    price: 66000,
+    originalPrice: 75000,
+    description: 'Rich chocolate brown suede penny loafers finished with crisp white moccasin stitching and a contrasting white flat sole.',
+    details: [
+      'Deep chocolate brown suede upper',
+      'White hand-stitched apron accents',
+      'Padded footbed with smooth lining',
+      'Contrast white slip-resistant sole'
+    ],
+    image: '/assets/aistudio/IMG-20261220-WA0074_6472144a.jpg',
+    inStock: true,
+    stockCount: 11,
+    isFeatured: true,
+    sizes: ['EU 40', 'EU 41', 'EU 42', 'EU 43', 'EU 44', 'EU 45'],
+    createdAt: '2026-12-21T19:36:00Z'
+  },
+  {
+    id: 'zb-prod-013',
+    name: 'Off-White Suede Bit Loafers',
+    category: 'Shoes',
+    price: 68000,
+    originalPrice: 76000,
+    description: 'Clean off-white suede loafers topped with subtle gold-tone metal bar hardware and a warm beige flat sole for sharp daytime styling.',
+    details: [
+      'Off-white textured suede upper',
+      'Gold-tone metal bar hardware across the vamp',
+      'Soft interior lining',
+      'Warm beige rubber casual sole'
+    ],
+    image: '/assets/aistudio/IMG-20261220-WA0073_8d6a62f5.jpg',
+    inStock: true,
+    stockCount: 9,
+    isFeatured: true,
+    sizes: ['EU 40', 'EU 41', 'EU 42', 'EU 43', 'EU 44', 'EU 45'],
+    createdAt: '2026-12-21T19:35:00Z'
+  },
+  {
+    id: 'zb-prod-014',
+    name: 'Navy, Sand & Cognac Suede Bit Loafers',
+    category: 'Shoes',
+    price: 70000,
+    originalPrice: 78000,
+    description: 'Statement two-tone navy and sand suede loafers trimmed in cognac brown with silver-tone horsebit hardware and a beige rubber sole.',
+    details: [
+      'Two-tone navy and sand suede upper with cognac trim',
+      'Silver-tone horsebit front accent',
+      'White perimeter stitching detail',
+      'Cushioned casual beige sole'
+    ],
+    image: '/assets/aistudio/IMG-20261220-WA0083_3daaaf4f.jpg',
+    inStock: true,
+    stockCount: 10,
+    isFeatured: true,
+    sizes: ['EU 40', 'EU 41', 'EU 42', 'EU 43', 'EU 44', 'EU 45'],
+    createdAt: '2026-12-21T19:34:00Z'
+  },
+  {
+    id: 'zb-prod-015',
+    name: 'Burgundy-Red Suede Penny Loafers',
+    category: 'Shoes',
+    price: 66000,
+    originalPrice: 75000,
+    description: 'Bold burgundy-red suede penny loafers combining standout color with crisp white stitching and a clean white flat sole.',
+    details: [
+      'Burgundy-red suede upper',
+      'Traditional penny saddle detail',
+      'Contrast white moccasin stitching',
+      'Flexible white rubber outsole'
+    ],
+    image: '/assets/aistudio/IMG-20261220-WA0068_7b65467f.jpg',
+    inStock: true,
+    stockCount: 9,
+    isFeatured: false,
+    sizes: ['EU 40', 'EU 41', 'EU 42', 'EU 43', 'EU 44', 'EU 45'],
+    createdAt: '2026-12-21T19:33:00Z'
+  },
+  {
+    id: 'zb-prod-016',
+    name: 'Slate & Rust Suede Bit Loafers',
+    category: 'Shoes',
+    price: 70000,
+    originalPrice: 78000,
+    description: 'Charcoal slate and rust-brown suede loafers featuring a silver-tone metal horsebit strap and comfortable beige flat outsole.',
+    details: [
+      'Slate grey and rust-brown contrast suede upper',
+      'Silver-tone metal bit detailing',
+      'Tonal stitched apron construction',
+      'Light beige non-slip sole'
+    ],
+    image: '/assets/aistudio/IMG-20261220-WA0069_d1b545b3.jpg',
+    inStock: true,
+    stockCount: 10,
+    isFeatured: false,
+    sizes: ['EU 40', 'EU 41', 'EU 42', 'EU 43', 'EU 44', 'EU 45'],
+    createdAt: '2026-12-21T19:32:00Z'
+  },
+  {
+    id: 'zb-prod-017',
+    name: 'Forest Green Suede Penny Loafers',
+    category: 'Shoes',
+    price: 66000,
+    originalPrice: 75000,
+    description: 'Deep forest green suede penny loafers accented with white hand-stitched seams and a crisp white low-profile sole.',
+    details: [
+      'Forest green soft suede upper',
+      'White contrast apron stitching',
+      'Smooth tan interior lining',
+      'Durable white flat outsole'
+    ],
+    image: '/assets/aistudio/IMG-20261220-WA0082_1114b20a.jpg',
+    inStock: true,
+    stockCount: 12,
+    isFeatured: true,
+    sizes: ['EU 40', 'EU 41', 'EU 42', 'EU 43', 'EU 44', 'EU 45'],
+    createdAt: '2026-12-21T19:31:00Z'
+  },
+  {
+    id: 'zb-prod-018',
+    name: 'Plaid Studded Fold-Over High-Top Sneakers',
+    category: 'Sneakers',
+    price: 56000,
+    originalPrice: 64000,
+    description: 'Eye-catching black and red tartan high-top canvas sneakers finished with a pyramid-studded fold-over tongue flap and chunky white laces.',
+    details: [
+      'Black and red plaid canvas collar with fold-over cuff',
+      'Pyramid-studded front tongue flap',
+      'Classic white rubber toe cap and foxing',
+      'Deep red waffle-pattern rubber outsole'
+    ],
+    image: '/assets/aistudio/IMG-20261220-WA0012_9be998be.jpg',
+    inStock: true,
+    stockCount: 10,
+    isFeatured: true,
+    sizes: ['EU 40', 'EU 41', 'EU 42', 'EU 43', 'EU 44', 'EU 45'],
+    createdAt: '2026-12-21T19:30:00Z'
+  },
+  {
+    id: 'zb-prod-019',
+    name: 'Black Canvas High-Tops with Chunky Laces',
+    category: 'Sneakers',
+    price: 52000,
+    originalPrice: 60000,
+    description: 'Classic black textured canvas high-top sneakers elevated with oversized white woven rope laces and clean white rubber cupsole.',
+    details: [
+      'Durable black textured canvas upper',
+      'Oversized white woven rope laces',
+      'Reinforced white toe cap and midsole',
+      'Tonal stitched ankle patch detail'
+    ],
+    image: '/assets/aistudio/IMG-20261219-WA0221_02079ce1.jpg',
+    inStock: true,
+    stockCount: 14,
+    isFeatured: true,
+    sizes: ['EU 40', 'EU 41', 'EU 42', 'EU 43', 'EU 44', 'EU 45'],
+    createdAt: '2026-12-21T19:29:00Z'
+  },
+  {
+    id: 'zb-prod-020',
+    name: 'Black & Cream Drawstring Trousers',
+    category: 'Fashion Wears',
+    price: 32000,
+    originalPrice: 38000,
+    description: 'Relaxed straight-leg casual trousers available in solid black and natural cream with contrast brown waistband trim and matching drawcords.',
+    details: [
+      'Breathable woven cotton-blend fabric',
+      'Elasticated contrast brown waistband with long cords',
+      'Straight relaxed leg silhouette',
+      'Available in black and natural cream'
+    ],
+    image: '/assets/aistudio/IMG-20261123-WA0032_801825aa.jpg',
+    inStock: true,
+    stockCount: 16,
+    isFeatured: true,
+    sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+    createdAt: '2026-12-21T19:28:00Z'
+  },
+  {
+    id: 'zb-prod-021',
+    name: 'Ribbed V-Neck Long-Sleeve Knitwear',
+    category: 'Fashion Wears',
+    price: 38000,
+    originalPrice: 44000,
+    description: 'Smart ribbed v-neck long-sleeve knit sweater available in white, dark espresso brown, taupe, and black for effortless layering.',
+    details: [
+      'Soft vertical-ribbed knit texture',
+      'Clean v-neckline and long fitted cuffs',
+      'Subtle embroidered chest emblem',
+      'Available in white, brown, taupe, and black'
+    ],
+    image: '/assets/aistudio/IMG-20261206-WA0077_648f100c.jpg',
+    inStock: true,
+    stockCount: 20,
+    isFeatured: true,
+    sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+    createdAt: '2026-12-21T19:27:00Z'
+  },
+  {
+    id: 'zb-prod-022',
+    name: 'Essential Heavyweight Crew-Neck Tee',
+    category: 'Fashion Wears',
+    price: 22000,
+    originalPrice: 26000,
+    description: 'Solid everyday heavyweight crew-neck t-shirts with a clean collar rib, available in forest green, white, sand, black, cream, navy, and brown.',
+    details: [
+      'Heavyweight soft cotton jersey',
+      'Structured thick ribbed crew neckline',
+      'Clean minimal solid finish',
+      '7 core everyday colors available'
+    ],
+    image: '/assets/aistudio/IMG-20261212-WA0181_50501f17.jpg',
+    inStock: true,
+    stockCount: 30,
+    isFeatured: true,
+    sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+    createdAt: '2026-12-21T19:26:00Z'
+  },
+  {
+    id: 'zb-prod-023',
+    name: 'Straight-Leg Denim Jeans (Multiple Washes)',
+    category: 'Fashion Wears',
+    price: 36000,
+    originalPrice: 42000,
+    description: 'Everyday straight-leg denim jeans offered across seven clean washes: white, black, acid olive, washed charcoal, dark indigo, light blue, and mid-blue.',
+    details: [
+      'Durable mid-weight cotton denim',
+      'Classic five-pocket straight-leg cut',
+      'Choice of 7 versatile washes',
+      'Ideal for pairing with sneakers or loafers'
+    ],
+    image: '/assets/aistudio/IMG-20261204-WA0369_a570732d.jpg',
+    inStock: true,
+    stockCount: 24,
+    isFeatured: true,
+    sizes: ['30', '32', '34', '36', '38'],
+    createdAt: '2026-12-21T19:25:00Z'
+  },
+  {
+    id: 'zb-prod-024',
+    name: 'Whipstitch-Pocket Button-Down Shirt',
+    category: 'Fashion Wears',
+    price: 35000,
+    originalPrice: 42000,
+    description: 'Structured long-sleeve button-down shirts in cream and dark charcoal featuring standout contrast whipstitching along both chest pockets.',
+    details: [
+      'Soft structured cotton-blend shirting',
+      'Dual chest pockets with contrast whipstitch trim',
+      'Full front button closure and crisp collar',
+      'Available in cream and charcoal'
+    ],
+    image: '/assets/aistudio/IMG-20261219-WA0013_89165065.jpg',
+    inStock: true,
+    stockCount: 14,
+    isFeatured: true,
+    sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+    createdAt: '2026-12-21T19:24:00Z'
+  },
+  {
+    id: 'zb-prod-025',
+    name: 'Embroidered Black Flared Denim Jeans',
+    category: 'Fashion Wears',
+    price: 48000,
+    originalPrice: 56000,
+    description: 'Statement washed black flared denim jeans detailed with intricate gold-tone embroidery along the lower leg, pocket accent, and raw frayed hems.',
+    details: [
+      'Washed black stretch-free streetwear denim',
+      'Gold-tone embroidered artwork panel',
+      'Subtle whisker fading across the thigh',
+      'Raw frayed flared hem finish'
+    ],
+    image: '/assets/aistudio/IMG-20261220-WA0052_452d37f1.jpg',
+    inStock: true,
+    stockCount: 9,
+    isFeatured: true,
+    sizes: ['30', '32', '34', '36', '38'],
+    createdAt: '2026-12-21T19:23:00Z'
+  },
+  {
+    id: 'zb-prod-026',
+    name: 'Teal Graphic Crewneck Sweatshirt',
+    category: 'Fashion Wears',
+    price: 34000,
+    originalPrice: 40000,
+    description: 'Vibrant oversized teal green crewneck sweatshirt detailed with a minimal front optical heart graphic, ribbed cuffs, and soft fleece interior.',
+    details: [
+      'Relaxed drop-shoulder silhouette',
+      'Bold teal green colorway',
+      'Optical line heart chest graphic print',
+      'Ribbed collar, hem, and cuffs'
+    ],
+    image: '/assets/aistudio/IMG-20261220-WA0095_01b56ace.jpg',
+    inStock: true,
+    stockCount: 13,
+    isFeatured: false,
+    sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+    createdAt: '2026-12-21T19:22:00Z'
+  },
+  {
+    id: 'zb-prod-027',
+    name: 'Classic Straight-Cut Denim Jeans Collection',
+    category: 'Fashion Wears',
+    price: 36000,
+    originalPrice: 42000,
+    description: 'Clean straight-cut denim jeans folded across seven core washes including crisp white, solid black, muted olive, charcoal, and classic blue tones.',
+    details: [
+      'Comfortable everyday straight-cut fit',
+      'Reinforced hardware and belt loops',
+      'Available in seven color washes',
+      'Pairs easily with tees, shirts, and sneakers'
+    ],
+    image: '/assets/aistudio/IMG-20261204-WA0399_4e69668b.jpg',
+    inStock: true,
+    stockCount: 20,
+    isFeatured: false,
+    sizes: ['30', '32', '34', '36', '38'],
+    createdAt: '2026-12-21T19:21:00Z'
+  },
+  {
+    id: 'zb-prod-028',
+    name: 'Black Crest Graphic Long-Sleeve Knit Top',
+    category: 'Fashion Wears',
+    price: 30000,
+    originalPrice: 36000,
+    description: 'Lightweight black long-sleeve knit top printed with a detailed monochrome heraldic crest graphic across the front.',
+    details: [
+      'Lightweight textured black knit fabric',
+      'Monochrome heraldic crest front graphic',
+      'Relaxed neckline and raw-style bottom edge',
+      'Versatile layering or standalone piece'
+    ],
+    image: '/assets/aistudio/IMG-20261219-WA0225_e721ef8b.jpg',
+    inStock: true,
+    stockCount: 12,
+    isFeatured: false,
+    sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+    createdAt: '2026-12-21T19:20:00Z'
   }
 ];
 
@@ -248,6 +648,7 @@ const DEFAULT_GALLERY = [
     category: 'Shoes',
     image: '/assets/aistudio/IMG-20261220-WA0064_73c9b729.jpg',
     mediaType: 'image',
+    price: 68000,
     caption: 'Polished dark brown leather moccasin-stitched loafers resting on a sturdy black sole.',
     createdAt: '2026-12-21T19:39:00Z'
   },
@@ -257,6 +658,7 @@ const DEFAULT_GALLERY = [
     category: 'Shoes',
     image: '/assets/aistudio/IMG-20261220-WA0065_1659bbf7.jpg',
     mediaType: 'image',
+    price: 75000,
     caption: 'Refined burgundy-brown smooth leather dress penny loafers with a low stacked heel and tan interior.',
     createdAt: '2026-12-21T19:38:00Z'
   },
@@ -266,6 +668,7 @@ const DEFAULT_GALLERY = [
     category: 'Shoes',
     image: '/assets/aistudio/IMG-20261220-WA0067_dc1e89c3.jpg',
     mediaType: 'image',
+    price: 65000,
     caption: 'Soft slate grey suede casual loafers finished with contrast stitching and a light beige sole.',
     createdAt: '2026-12-21T19:37:00Z'
   },
@@ -275,6 +678,7 @@ const DEFAULT_GALLERY = [
     category: 'Shoes',
     image: '/assets/aistudio/IMG-20261220-WA0074_6472144a.jpg',
     mediaType: 'image',
+    price: 66000,
     caption: 'Rich chocolate brown suede penny loafers accented with white hand-stitching and crisp white sole.',
     createdAt: '2026-12-21T19:36:00Z'
   },
@@ -284,6 +688,7 @@ const DEFAULT_GALLERY = [
     category: 'Shoes',
     image: '/assets/aistudio/IMG-20261220-WA0073_8d6a62f5.jpg',
     mediaType: 'image',
+    price: 68000,
     caption: 'Clean off-white suede loafers topped with gold-tone metal bar hardware and a warm beige sole.',
     createdAt: '2026-12-21T19:35:00Z'
   },
@@ -293,6 +698,7 @@ const DEFAULT_GALLERY = [
     category: 'Shoes',
     image: '/assets/aistudio/IMG-20261220-WA0083_3daaaf4f.jpg',
     mediaType: 'image',
+    price: 70000,
     caption: 'Two-tone navy and sand suede loafers trimmed in cognac brown with silver-tone horsebit detailing.',
     createdAt: '2026-12-21T19:34:00Z'
   },
@@ -302,6 +708,7 @@ const DEFAULT_GALLERY = [
     category: 'Shoes',
     image: '/assets/aistudio/IMG-20261220-WA0068_7b65467f.jpg',
     mediaType: 'image',
+    price: 66000,
     caption: 'Bold deep red suede slip-on penny loafers paired with contrast white soles.',
     createdAt: '2026-12-21T19:33:00Z'
   },
@@ -311,6 +718,7 @@ const DEFAULT_GALLERY = [
     category: 'Shoes',
     image: '/assets/aistudio/IMG-20261220-WA0069_d1b545b3.jpg',
     mediaType: 'image',
+    price: 70000,
     caption: 'Charcoal slate and rust-brown suede loafers with silver-tone metal bit accent on a beige sole.',
     createdAt: '2026-12-21T19:32:00Z'
   },
@@ -320,6 +728,7 @@ const DEFAULT_GALLERY = [
     category: 'Shoes',
     image: '/assets/aistudio/IMG-20261220-WA0082_1114b20a.jpg',
     mediaType: 'image',
+    price: 66000,
     caption: 'Deep forest green suede penny loafers finished with white moccasin stitching and crisp white soles.',
     createdAt: '2026-12-21T19:31:00Z'
   },
@@ -329,6 +738,7 @@ const DEFAULT_GALLERY = [
     category: 'Sneakers',
     image: '/assets/aistudio/IMG-20261220-WA0012_9be998be.jpg',
     mediaType: 'image',
+    price: 56000,
     caption: 'Black and red tartan high-top canvas sneakers featuring a pyramid-studded fold-over tongue flap.',
     createdAt: '2026-12-21T19:30:00Z'
   },
@@ -338,6 +748,7 @@ const DEFAULT_GALLERY = [
     category: 'Sneakers',
     image: '/assets/aistudio/IMG-20261219-WA0221_02079ce1.jpg',
     mediaType: 'image',
+    price: 52000,
     caption: 'Classic black textured canvas high-top sneakers styled with oversized white woven rope laces.',
     createdAt: '2026-12-21T19:29:00Z'
   },
@@ -347,6 +758,7 @@ const DEFAULT_GALLERY = [
     category: 'Fashion Wears',
     image: '/assets/aistudio/IMG-20261123-WA0032_801825aa.jpg',
     mediaType: 'image',
+    price: 32000,
     caption: 'Relaxed straight-leg trousers in solid black and natural cream with contrast brown waistband and cords.',
     createdAt: '2026-12-21T19:28:00Z'
   },
@@ -356,6 +768,7 @@ const DEFAULT_GALLERY = [
     category: 'Fashion Wears',
     image: '/assets/aistudio/IMG-20261206-WA0077_648f100c.jpg',
     mediaType: 'image',
+    price: 38000,
     caption: 'Clean ribbed v-neck long-sleeve knit sweaters available in white, dark brown, taupe, and black.',
     createdAt: '2026-12-21T19:27:00Z'
   },
@@ -365,6 +778,7 @@ const DEFAULT_GALLERY = [
     category: 'Fashion Wears',
     image: '/assets/aistudio/IMG-20261212-WA0181_50501f17.jpg',
     mediaType: 'image',
+    price: 22000,
     caption: 'Solid everyday boxy crew-neck t-shirts in forest green, white, sand, black, cream, navy, and brown.',
     createdAt: '2026-12-21T19:26:00Z'
   },
@@ -374,6 +788,7 @@ const DEFAULT_GALLERY = [
     category: 'Fashion Wears',
     image: '/assets/aistudio/IMG-20261204-WA0369_a570732d.jpg',
     mediaType: 'image',
+    price: 36000,
     caption: 'Full flat-lay lineup of straight-leg denim spanning white, black, acid olive, washed charcoal, indigo, light blue, and mid-blue.',
     createdAt: '2026-12-21T19:25:00Z'
   },
@@ -383,6 +798,7 @@ const DEFAULT_GALLERY = [
     category: 'Fashion Wears',
     image: '/assets/aistudio/IMG-20261219-WA0013_89165065.jpg',
     mediaType: 'image',
+    price: 35000,
     caption: 'Structured long-sleeve shirts in cream and dark charcoal detailed with contrast whipstitch pocket trim.',
     createdAt: '2026-12-21T19:24:00Z'
   },
@@ -392,6 +808,7 @@ const DEFAULT_GALLERY = [
     category: 'Fashion Wears',
     image: '/assets/aistudio/IMG-20261220-WA0052_452d37f1.jpg',
     mediaType: 'image',
+    price: 48000,
     caption: 'Washed black flared denim jeans featuring gold-tone embroidered artwork along the leg and raw frayed hems.',
     createdAt: '2026-12-21T19:23:00Z'
   },
@@ -401,6 +818,7 @@ const DEFAULT_GALLERY = [
     category: 'Fashion Wears',
     image: '/assets/aistudio/IMG-20261220-WA0095_01b56ace.jpg',
     mediaType: 'image',
+    price: 34000,
     caption: 'Oversized teal green graphic crewneck sweatshirt styled with a black rose-embroidered baseball cap.',
     createdAt: '2026-12-21T19:22:00Z'
   },
@@ -410,6 +828,7 @@ const DEFAULT_GALLERY = [
     category: 'Fashion Wears',
     image: '/assets/aistudio/IMG-20261204-WA0399_4e69668b.jpg',
     mediaType: 'image',
+    price: 36000,
     caption: 'Seven-wash stack of crisp straight-cut denim jeans in white, black, muted olive, charcoal, indigo, and blue washes.',
     createdAt: '2026-12-21T19:21:00Z'
   },
@@ -419,6 +838,7 @@ const DEFAULT_GALLERY = [
     category: 'Fashion Wears',
     image: '/assets/aistudio/IMG-20261219-WA0225_e721ef8b.jpg',
     mediaType: 'image',
+    price: 30000,
     caption: 'Lightweight black long-sleeve knitwear printed with a detailed monochrome heraldic crest graphic.',
     createdAt: '2026-12-21T19:20:00Z'
   },
