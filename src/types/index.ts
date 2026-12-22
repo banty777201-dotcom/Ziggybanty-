@@ -78,6 +78,7 @@ export interface GalleryItem {
   title: string;
   category: string;
   image: string;
+  mediaType?: 'image' | 'video';
   caption: string;
   createdAt: string;
 }

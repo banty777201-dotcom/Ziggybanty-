@@ -803,14 +803,14 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           <div className="space-y-6">
             <div>
               <h2 className="font-display text-xl font-bold text-white">Storefront Gallery</h2>
-              <p className="text-xs text-zinc-400">Add or remove photos displayed in the Ziggybanty Gallery section.</p>
+              <p className="text-xs text-zinc-400">Add or remove photos and videos displayed in the Ziggybanty Gallery section.</p>
             </div>
 
             <form
               onSubmit={handleAddGalleryItem}
               className="bg-zinc-900 border border-zinc-800 rounded-xl p-5 space-y-4 text-xs"
             >
-              <div className="font-bold text-white uppercase tracking-wider">Add Gallery Photo</div>
+              <div className="font-bold text-white uppercase tracking-wider">Add Gallery Media</div>
               {galleryError && (
                 <div className="p-2.5 rounded bg-red-950/60 border border-red-800 text-red-300">
                   {galleryError}
@@ -830,15 +830,16 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   onChange={e => setGalleryForm({ ...galleryForm, category: e.target.value })}
                   className="px-3 py-2 rounded bg-black border border-zinc-700 text-white focus:ring-1 focus:ring-[#70DC32]"
                 >
-                  <option value="Accessories">Accessories</option>
+                  <option value="Watches">Watches</option>
                   <option value="Sneakers">Sneakers</option>
                   <option value="Shoes">Shoes</option>
                   <option value="Fashion Wears">Fashion Wears</option>
                   <option value="Bags & Perfumes">Bags & Perfumes</option>
+                  <option value="Accessories">Accessories</option>
                 </select>
                 <input
                   type="text"
-                  placeholder="Image URL (e.g. https://i.imgur.com/...)"
+                  placeholder="Image or MP4 URL (e.g. https://...)"
                   value={galleryForm.image}
                   onChange={e => setGalleryForm({ ...galleryForm, image: e.target.value })}
                   className="px-3 py-2 rounded bg-black border border-zinc-700 text-white font-mono text-[11px] focus:ring-1 focus:ring-[#70DC32]"
@@ -858,38 +859,54 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   className="inline-flex items-center justify-center gap-1.5 px-5 py-2 rounded-lg bg-[#70DC32] hover:bg-[#62c928] text-black font-extrabold uppercase tracking-wider cursor-pointer"
                 >
                   <Plus className="w-4 h-4" />
-                  <span>Add Photo</span>
+                  <span>Add Media</span>
                 </button>
               </div>
             </form>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {gallery.map(item => (
-                <div key={item.id} className="bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden flex flex-col">
-                  <div className="aspect-square bg-black overflow-hidden">
-                    <img
-                      src={item.image}
-                      alt={item.title}
-                      referrerPolicy="no-referrer"
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <div className="p-4 flex items-start justify-between gap-2">
-                    <div className="min-w-0">
-                      <div className="text-[11px] text-[#70DC32] font-semibold">{item.category}</div>
-                      <div className="font-bold text-white text-sm truncate">{item.title}</div>
-                      <div className="text-xs text-zinc-400 line-clamp-2 mt-0.5">{item.caption}</div>
+              {gallery.map(item => {
+                const isVideo = item.mediaType === 'video' || /\.(mp4|webm|mov)(\?|$)/i.test(item.image);
+                return (
+                  <div key={item.id} className="bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden flex flex-col">
+                    <div className="aspect-square bg-black overflow-hidden relative">
+                      {isVideo ? (
+                        <video
+                          src={item.image}
+                          muted
+                          playsInline
+                          preload="metadata"
+                          controls
+                          className="w-full h-full object-cover"
+                        />
+                      ) : (
+                        <img
+                          src={item.image}
+                          alt={item.title}
+                          referrerPolicy="no-referrer"
+                          className="w-full h-full object-cover"
+                        />
+                      )}
                     </div>
-                    <button
-                      onClick={() => handleDeleteGalleryItem(item.id)}
-                      className="p-1.5 rounded hover:bg-red-950 text-red-400 hover:text-red-300 shrink-0 cursor-pointer"
-                      title="Delete Photo"
-                    >
-                      <Trash2 className="w-4 h-4" />
-                    </button>
+                    <div className="p-4 flex items-start justify-between gap-2">
+                      <div className="min-w-0">
+                        <div className="text-[11px] text-[#70DC32] font-semibold">
+                          {item.category}{isVideo ? ' · Video' : ''}
+                        </div>
+                        <div className="font-bold text-white text-sm truncate">{item.title}</div>
+                        <div className="text-xs text-zinc-400 line-clamp-2 mt-0.5">{item.caption}</div>
+                      </div>
+                      <button
+                        onClick={() => handleDeleteGalleryItem(item.id)}
+                        className="p-1.5 rounded hover:bg-red-950 text-red-400 hover:text-red-300 shrink-0 cursor-pointer"
+                        title="Delete Item"
+                      >
+                        <Trash2 className="w-4 h-4" />
+                      </button>
+                    </div>
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           </div>
         )}

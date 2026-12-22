@@ -2,16 +2,297 @@
   {
     "id": "gal-001",
     "title": "Mesh-Strap Diver Wristwatch",
-    "category": "Accessories",
-    "image": "https://i.imgur.com/DHSRHmz.png",
+    "category": "Watches",
+    "image": "/assets/aistudio/0a35b4a786b84e249fe34b476044e6b1_1794486388257_6eb0b2da.jpg",
+    "mediaType": "image",
     "caption": "Classic dark-dial timepiece paired with a sleek metallic mesh bracelet.",
     "createdAt": "2026-12-21T08:40:00Z"
+  },
+  {
+    "id": "gal-007",
+    "title": "Skeleton Automatic Watch Showcase",
+    "category": "Watches",
+    "image": "/assets/aistudio/0b2a15144929489d9e085f1062e9a587_1794486436146_2d126974.mp4",
+    "mediaType": "video",
+    "caption": "Openwork automatic timepiece with luminous green accents, exhibition caseback, and textured brown leather strap.",
+    "createdAt": "2026-12-21T19:00:00Z"
+  },
+  {
+    "id": "gal-008",
+    "title": "Rose-Gold Green Dial Sport Watch",
+    "category": "Watches",
+    "image": "/assets/aistudio/dc7a251e211e4648aa657598f5b0dab5_1794486436432_8015da67.mp4",
+    "mediaType": "video",
+    "caption": "Textured emerald-green dial framed in a rose-gold-tone case with a ribbed rubber strap and butterfly clasp.",
+    "createdAt": "2026-12-21T18:59:00Z"
+  },
+  {
+    "id": "gal-009",
+    "title": "Double-Flywheel Automatic Watch Lineup",
+    "category": "Watches",
+    "image": "/assets/aistudio/66dbbf15d1b845898ee1a059d73a5608_1794486435910_a210ebde.mp4",
+    "mediaType": "video",
+    "caption": "Rose-gold-tone skeleton watches available in blue, black, dark green, and champagne dial finishes.",
+    "createdAt": "2026-12-21T18:58:00Z"
+  },
+  {
+    "id": "gal-010",
+    "title": "Studded & Paint-Splatter Skate Sneakers",
+    "category": "Sneakers",
+    "image": "/assets/aistudio/a4f60bab495d4017beafb959bdcf6d88_1793714362345_ea9089b9.mp4",
+    "mediaType": "video",
+    "caption": "Low-top streetwear lineup featuring black studded, camo, tapestry, and paint-splatter finishes.",
+    "createdAt": "2026-12-21T18:57:00Z"
+  },
+  {
+    "id": "gal-011",
+    "title": "Embroidered Cotton Baseball Caps",
+    "category": "Accessories",
+    "image": "/assets/aistudio/3decfaccdd324fbf8b98a06eca01a877_1794063922477_16bde102.mp4",
+    "mediaType": "video",
+    "caption": "Black and beige everyday caps finished with contrast brim trim, checked interior lining, and leather back strap.",
+    "createdAt": "2026-12-21T18:56:00Z"
+  },
+  {
+    "id": "gal-012",
+    "title": "Ornate Gold & Black Cushion-Case Watch",
+    "category": "Watches",
+    "image": "/assets/aistudio/4d59f921ec434b3c8d23d7049105f8b8_1794486388155_f7e4ce4e.jpg",
+    "mediaType": "image",
+    "caption": "Statement cushion-case timepiece with intricate black-and-gold scrollwork dial on a brown leather strap.",
+    "createdAt": "2026-12-21T18:55:00Z"
+  },
+  {
+    "id": "gal-013",
+    "title": "Two-Tone Blue Chronograph Watch",
+    "category": "Watches",
+    "image": "/assets/aistudio/65e953587f08401dafb9efe106f67997_1794486387851_8d1a91e2.jpg",
+    "mediaType": "image",
+    "caption": "Bold two-tone bezel chronograph with deep blue dial and fitted black rubber strap.",
+    "createdAt": "2026-12-21T18:54:00Z"
+  },
+  {
+    "id": "gal-014",
+    "title": "Octagonal Sport Watches Collection",
+    "category": "Watches",
+    "image": "/assets/aistudio/529fcb9f7d344d9082b6c5553ded89a4_1794486387735_83fb6cff.jpg",
+    "mediaType": "image",
+    "caption": "Architectural octagonal bezels paired with black, blue, burgundy, and forest green textured rubber straps.",
+    "createdAt": "2026-12-21T18:53:00Z"
+  },
+  {
+    "id": "gal-015",
+    "title": "Black-Dial Tan Leather Chronograph",
+    "category": "Watches",
+    "image": "/assets/aistudio/0be1ae1185ba4db6b6f4bc9d2f35ae88_1794486388063_19c054d4.jpg",
+    "mediaType": "image",
+    "caption": "Boxed chronograph watch pairing a deep black dial with a perforated tan leather strap.",
+    "createdAt": "2026-12-21T18:52:00Z"
+  },
+  {
+    "id": "gal-016",
+    "title": "Boxed Chronograph Watch Pair",
+    "category": "Watches",
+    "image": "/assets/aistudio/0a3899be4083411fbd0c44358038f7ed_1794486387942_e0768fa3.jpg",
+    "mediaType": "image",
+    "caption": "Dual presentation featuring blue-dial steel and rose-gold-tone grey-dial chronographs on black textured straps.",
+    "createdAt": "2026-12-21T18:51:00Z"
+  },
+  {
+    "id": "gal-017",
+    "title": "Olive & Triple-Black Quilted Sneakers",
+    "category": "Sneakers",
+    "image": "/assets/aistudio/8ad120ea95124a20a2bf42a6741df503_1794130650409_2b59698d.jpg",
+    "mediaType": "image",
+    "caption": "Chunky quilted low-top sneaker options in tonal olive green and triple black.",
+    "createdAt": "2026-12-21T18:50:00Z"
+  },
+  {
+    "id": "gal-018",
+    "title": "Orange & Black Mesh Runner Sneakers",
+    "category": "Sneakers",
+    "image": "/assets/aistudio/33e8a53483564fb2b13fc11ef69e5eeb_1793784852423_c10d8685.jpg",
+    "mediaType": "image",
+    "caption": "Breathable orange-and-black mesh runners detailed with rope laces and metallic charm accent.",
+    "createdAt": "2026-12-21T18:49:00Z"
+  },
+  {
+    "id": "gal-019",
+    "title": "On-Foot Orange & Black Mesh Runners",
+    "category": "Sneakers",
+    "image": "/assets/aistudio/2f00bfd53f5f4e138cf102b261c529e7_1793784852571_f4ba82cb.jpg",
+    "mediaType": "image",
+    "caption": "Close-up on-foot styling showcasing the sculptural sole profile of the orange-and-black mesh runners.",
+    "createdAt": "2026-12-21T18:48:00Z"
+  },
+  {
+    "id": "gal-020",
+    "title": "Textured Low-Top Performance Sneakers",
+    "category": "Sneakers",
+    "image": "/assets/aistudio/9132a757829140eba1d063929a25592a_1793714343618_40ca6214.jpg",
+    "mediaType": "image",
+    "caption": "Multi-colourway athletic low-tops available in white/red, tonal grey, and navy with lime-green hits.",
+    "createdAt": "2026-12-21T18:47:00Z"
+  },
+  {
+    "id": "gal-021",
+    "title": "Black & Silver Runners with Snapback",
+    "category": "Sneakers",
+    "image": "/assets/aistudio/a31cfbbf1bb54c51b4e0a7f240f413fc_1793785088427_c6cf210f.jpg",
+    "mediaType": "image",
+    "caption": "Metallic silver-and-black athletic sneakers styled alongside a matching black embroidered snapback cap.",
+    "createdAt": "2026-12-21T18:46:00Z"
+  },
+  {
+    "id": "gal-022",
+    "title": "Tapestry & Lime-Eyelet Studded Sneakers",
+    "category": "Sneakers",
+    "image": "/assets/aistudio/0e839136a686464db954cdcf53dd752e_1793714350996_9a55d22e.jpg",
+    "mediaType": "image",
+    "caption": "Statement low-top skate sneakers in floral navy tapestry and cream with neon-green eyelet studs.",
+    "createdAt": "2026-12-21T18:45:00Z"
+  },
+  {
+    "id": "gal-023",
+    "title": "Slate Graphic Tee & Black Cargo Shorts",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/3f29814d0f6d45f888207350536ae1f1_1794130690669_d0434c2e.jpg",
+    "mediaType": "image",
+    "caption": "Relaxed two-piece streetwear pairing combining a slate graphic tee with black drawstring cargo shorts.",
+    "createdAt": "2026-12-21T18:44:00Z"
+  },
+  {
+    "id": "gal-024",
+    "title": "Black & Cobalt Zip Tracksuit Set",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/5b7bb45c88684ac99e172c05a758b5a6_1794130681544_7bc424b9.jpg",
+    "mediaType": "image",
+    "caption": "Colour-block black, charcoal, and cobalt blue hooded zip jacket matched with tapered joggers.",
+    "createdAt": "2026-12-21T18:43:00Z"
+  },
+  {
+    "id": "gal-025",
+    "title": "Life Hustlers Distressed Graphic Tee",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/6f83f23702a7459bbca8b099b2cacf71_1793784873423_75e19e07.jpg",
+    "mediaType": "image",
+    "caption": "Black boxy streetwear t-shirt featuring bold distressed chest typography.",
+    "createdAt": "2026-12-21T18:42:00Z"
+  },
+  {
+    "id": "gal-026",
+    "title": "Washed Charcoal Tee & Cargo Shorts Set",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/8f1e14b16d0f4122a6c49bd78f348423_1794130690550_8f6dd040.jpg",
+    "mediaType": "image",
+    "caption": "Faded charcoal graphic t-shirt paired cleanly with relaxed grey utility cargo shorts.",
+    "createdAt": "2026-12-21T18:41:00Z"
+  },
+  {
+    "id": "gal-027",
+    "title": "Light Wash & Black Straight Denim",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/43c7d63c63d74edcae37ce2ce617baae_1794125172507_943d07d4.jpg",
+    "mediaType": "image",
+    "caption": "Everyday straight-leg denim jeans available in classic light wash blue and jet black.",
+    "createdAt": "2026-12-21T18:40:00Z"
+  },
+  {
+    "id": "gal-028",
+    "title": "Black & Crisp White Straight Denim",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/48e436f808e9456fa1df649677f3b689_1794125172262_2e48eade.jpg",
+    "mediaType": "image",
+    "caption": "Clean monochrome denim pair styled in solid black and crisp off-white straight cuts.",
+    "createdAt": "2026-12-21T18:39:00Z"
+  },
+  {
+    "id": "gal-029",
+    "title": "Acid-Wash & Dark Indigo Denim Jeans",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/64aedb8fcc2f49399408faab617232c3_1794125171797_62825538.jpg",
+    "mediaType": "image",
+    "caption": "Relaxed denim duo featuring vintage acid-wash grey and deep indigo rinses.",
+    "createdAt": "2026-12-21T18:38:00Z"
+  },
+  {
+    "id": "gal-030",
+    "title": "Mid-Wash & Faded Charcoal Denim",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/aa33f1bf937d4bd6a6fcdc58e9892f73_1794125171589_7700696b.jpg",
+    "mediaType": "image",
+    "caption": "Versatile mid-blue and faded charcoal straight-leg jeans built for daily rotation.",
+    "createdAt": "2026-12-21T18:37:00Z"
+  },
+  {
+    "id": "gal-031",
+    "title": "Red 2003 Rhinestone Oversized Tee",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/93f18043cbe543fca61d90bee3a14064_1794130572197_940d74a5.jpg",
+    "mediaType": "image",
+    "caption": "Vibrant red heavyweight oversized t-shirt decorated with scattered star studs and chest motif.",
+    "createdAt": "2026-12-21T18:36:00Z"
+  },
+  {
+    "id": "gal-032",
+    "title": "Navy, White & Orange Tracksuit Set",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/466ae1f2243248559cab4f8188520e0c_1794130681216_b2ab4c71.jpg",
+    "mediaType": "image",
+    "caption": "Sporty hooded zip tracksuit crafted with crisp navy, white, and orange colour-blocking.",
+    "createdAt": "2026-12-21T18:35:00Z"
+  },
+  {
+    "id": "gal-033",
+    "title": "Navy & Cobalt Windbreaker Tracksuit",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/a6fbd745d5854fee9c29e6217d82409d_1794130681695_96b6cb3f.jpg",
+    "mediaType": "image",
+    "caption": "Lightweight two-piece hooded windbreaker set in navy, cobalt blue, and white panels.",
+    "createdAt": "2026-12-21T18:34:00Z"
+  },
+  {
+    "id": "gal-034",
+    "title": "White Graphic Tee & Coral Sweatpants",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/c4b1e4d56be041bdabe89cd5f543ed5b_1794130681830_45de8a9a.jpg",
+    "mediaType": "image",
+    "caption": "Casual comfort pairing with a white statement graphic tee and relaxed coral fleece sweatpants.",
+    "createdAt": "2026-12-21T18:33:00Z"
+  },
+  {
+    "id": "gal-035",
+    "title": "Beige & Black Utility Cargo Shorts",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/d634a532c56f4b408fea50036bb0a41a_1794130681408_f6a5605e.jpg",
+    "mediaType": "image",
+    "caption": "Multi-pocket utility cargo shorts presented in sand beige and matte black.",
+    "createdAt": "2026-12-21T18:32:00Z"
+  },
+  {
+    "id": "gal-036",
+    "title": "Embroidered Button-Down Oxford Shirts",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/2c4e0d7348774207a900713afa1656d3_1793966371844_7d16ab4d.jpg",
+    "mediaType": "image",
+    "caption": "Tailored button-down Oxford shirt options featuring subtle embroidered detailing in pink, mint green, and white.",
+    "createdAt": "2026-12-21T18:31:00Z"
+  },
+  {
+    "id": "gal-037",
+    "title": "Dark Embossed Zip Clutch Organisers",
+    "category": "Bags & Perfumes",
+    "image": "/assets/aistudio/437973ab0bbe425582b03c48d7b850ed_1794130622696_fb7b35ee.jpg",
+    "mediaType": "image",
+    "caption": "Structured dark embossed wrist-strap clutches and everyday zip organiser bags.",
+    "createdAt": "2026-12-21T18:30:00Z"
   },
   {
     "id": "gal-002",
     "title": "Camo Tactical Studded Runner",
     "category": "Sneakers",
     "image": "https://i.imgur.com/7RebnKi.png",
+    "mediaType": "image",
     "caption": "Signature streetwear silhouette from the Ziggybanty sneakers collection.",
     "createdAt": "2026-11-13T09:15:00Z"
   },
@@ -20,6 +301,7 @@
     "title": "Shadow High-Top Sneaker",
     "category": "Sneakers",
     "image": "https://i.imgur.com/EhtMcLx.png",
+    "mediaType": "image",
     "caption": "Statement high-top style built for bold everyday presence.",
     "createdAt": "2026-11-13T09:48:00Z"
   },
@@ -28,6 +310,7 @@
     "title": "Cognac Brogue Oxford Shoes",
     "category": "Shoes",
     "image": "/src/assets/images/product_brown_shoes_1794482686193.jpg",
+    "mediaType": "image",
     "caption": "Burnished brown brogues with crisp perforation detailing.",
     "createdAt": "2026-03-02T11:00:00Z"
   },
@@ -36,6 +319,7 @@
     "title": "Black & Green Signature Bomber",
     "category": "Fashion Wears",
     "image": "/src/assets/images/product_fashion_wear_1794482687120.jpg",
+    "mediaType": "image",
     "caption": "Tailored streetwear outerwear with Ziggybanty green trim accents.",
     "createdAt": "2026-03-03T12:00:00Z"
   },
@@ -44,6 +328,7 @@
     "title": "Noir Duffle & Or Blanc Fragrance",
     "category": "Bags & Perfumes",
     "image": "/src/assets/images/product_bag_perfume_1794482686882.jpg",
+    "mediaType": "image",
     "caption": "Textured travel carry paired with golden extrait de parfum.",
     "createdAt": "2026-03-04T13:00:00Z"
   }
