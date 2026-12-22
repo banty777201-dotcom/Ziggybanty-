@@ -1,5 +1,185 @@
 [
   {
+    "id": "gal-038",
+    "title": "Dark Brown Smooth Leather Slip-On Loafers",
+    "category": "Shoes",
+    "image": "/assets/aistudio/IMG-20261220-WA0064_73c9b729.jpg",
+    "mediaType": "image",
+    "caption": "Polished dark brown leather moccasin-stitched loafers resting on a sturdy black sole.",
+    "createdAt": "2026-12-21T19:39:00Z"
+  },
+  {
+    "id": "gal-039",
+    "title": "Burgundy-Brown Leather Penny Loafers",
+    "category": "Shoes",
+    "image": "/assets/aistudio/IMG-20261220-WA0065_1659bbf7.jpg",
+    "mediaType": "image",
+    "caption": "Refined burgundy-brown smooth leather dress penny loafers with a low stacked heel and tan interior.",
+    "createdAt": "2026-12-21T19:38:00Z"
+  },
+  {
+    "id": "gal-040",
+    "title": "Slate Grey Suede Slip-On Loafers",
+    "category": "Shoes",
+    "image": "/assets/aistudio/IMG-20261220-WA0067_dc1e89c3.jpg",
+    "mediaType": "image",
+    "caption": "Soft slate grey suede casual loafers finished with contrast stitching and a light beige sole.",
+    "createdAt": "2026-12-21T19:37:00Z"
+  },
+  {
+    "id": "gal-042",
+    "title": "Chocolate Brown Suede Penny Loafers",
+    "category": "Shoes",
+    "image": "/assets/aistudio/IMG-20261220-WA0074_6472144a.jpg",
+    "mediaType": "image",
+    "caption": "Rich chocolate brown suede penny loafers accented with white hand-stitching and crisp white sole.",
+    "createdAt": "2026-12-21T19:36:00Z"
+  },
+  {
+    "id": "gal-043",
+    "title": "Off-White Suede Bit Loafers",
+    "category": "Shoes",
+    "image": "/assets/aistudio/IMG-20261220-WA0073_8d6a62f5.jpg",
+    "mediaType": "image",
+    "caption": "Clean off-white suede loafers topped with gold-tone metal bar hardware and a warm beige sole.",
+    "createdAt": "2026-12-21T19:35:00Z"
+  },
+  {
+    "id": "gal-044",
+    "title": "Navy, Sand & Cognac Suede Bit Loafers",
+    "category": "Shoes",
+    "image": "/assets/aistudio/IMG-20261220-WA0083_3daaaf4f.jpg",
+    "mediaType": "image",
+    "caption": "Two-tone navy and sand suede loafers trimmed in cognac brown with silver-tone horsebit detailing.",
+    "createdAt": "2026-12-21T19:34:00Z"
+  },
+  {
+    "id": "gal-046",
+    "title": "Burgundy-Red Suede Penny Loafers",
+    "category": "Shoes",
+    "image": "/assets/aistudio/IMG-20261220-WA0068_7b65467f.jpg",
+    "mediaType": "image",
+    "caption": "Bold deep red suede slip-on penny loafers paired with contrast white soles.",
+    "createdAt": "2026-12-21T19:33:00Z"
+  },
+  {
+    "id": "gal-048",
+    "title": "Slate & Rust Suede Bit Loafers",
+    "category": "Shoes",
+    "image": "/assets/aistudio/IMG-20261220-WA0069_d1b545b3.jpg",
+    "mediaType": "image",
+    "caption": "Charcoal slate and rust-brown suede loafers with silver-tone metal bit accent on a beige sole.",
+    "createdAt": "2026-12-21T19:32:00Z"
+  },
+  {
+    "id": "gal-050",
+    "title": "Forest Green Suede Penny Loafers",
+    "category": "Shoes",
+    "image": "/assets/aistudio/IMG-20261220-WA0082_1114b20a.jpg",
+    "mediaType": "image",
+    "caption": "Deep forest green suede penny loafers finished with white moccasin stitching and crisp white soles.",
+    "createdAt": "2026-12-21T19:31:00Z"
+  },
+  {
+    "id": "gal-045",
+    "title": "Plaid Studded Fold-Over High-Top Sneakers",
+    "category": "Sneakers",
+    "image": "/assets/aistudio/IMG-20261220-WA0012_9be998be.jpg",
+    "mediaType": "image",
+    "caption": "Black and red tartan high-top canvas sneakers featuring a pyramid-studded fold-over tongue flap.",
+    "createdAt": "2026-12-21T19:30:00Z"
+  },
+  {
+    "id": "gal-055",
+    "title": "Black Canvas High-Tops with Chunky Laces",
+    "category": "Sneakers",
+    "image": "/assets/aistudio/IMG-20261219-WA0221_02079ce1.jpg",
+    "mediaType": "image",
+    "caption": "Classic black textured canvas high-top sneakers styled with oversized white woven rope laces.",
+    "createdAt": "2026-12-21T19:29:00Z"
+  },
+  {
+    "id": "gal-041",
+    "title": "Black & Cream Drawstring Trousers",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/IMG-20261123-WA0032_801825aa.jpg",
+    "mediaType": "image",
+    "caption": "Relaxed straight-leg trousers in solid black and natural cream with contrast brown waistband and cords.",
+    "createdAt": "2026-12-21T19:28:00Z"
+  },
+  {
+    "id": "gal-047",
+    "title": "Ribbed V-Neck Long-Sleeve Knitwear",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/IMG-20261206-WA0077_648f100c.jpg",
+    "mediaType": "image",
+    "caption": "Clean ribbed v-neck long-sleeve knit sweaters available in white, dark brown, taupe, and black.",
+    "createdAt": "2026-12-21T19:27:00Z"
+  },
+  {
+    "id": "gal-049",
+    "title": "Essential Heavyweight Crew-Neck Tees",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/IMG-20261212-WA0181_50501f17.jpg",
+    "mediaType": "image",
+    "caption": "Solid everyday boxy crew-neck t-shirts in forest green, white, sand, black, cream, navy, and brown.",
+    "createdAt": "2026-12-21T19:26:00Z"
+  },
+  {
+    "id": "gal-051",
+    "title": "Straight-Leg Denim Jeans Colourway Lineup",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/IMG-20261204-WA0369_a570732d.jpg",
+    "mediaType": "image",
+    "caption": "Full flat-lay lineup of straight-leg denim spanning white, black, acid olive, washed charcoal, indigo, light blue, and mid-blue.",
+    "createdAt": "2026-12-21T19:25:00Z"
+  },
+  {
+    "id": "gal-052",
+    "title": "Whipstitch-Pocket Button-Down Shirts",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/IMG-20261219-WA0013_89165065.jpg",
+    "mediaType": "image",
+    "caption": "Structured long-sleeve shirts in cream and dark charcoal detailed with contrast whipstitch pocket trim.",
+    "createdAt": "2026-12-21T19:24:00Z"
+  },
+  {
+    "id": "gal-053",
+    "title": "Embroidered Black Flared Denim Jeans",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/IMG-20261220-WA0052_452d37f1.jpg",
+    "mediaType": "image",
+    "caption": "Washed black flared denim jeans featuring gold-tone embroidered artwork along the leg and raw frayed hems.",
+    "createdAt": "2026-12-21T19:23:00Z"
+  },
+  {
+    "id": "gal-054",
+    "title": "Teal Crewneck Sweatshirt & Black Cap Look",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/IMG-20261220-WA0095_01b56ace.jpg",
+    "mediaType": "image",
+    "caption": "Oversized teal green graphic crewneck sweatshirt styled with a black rose-embroidered baseball cap.",
+    "createdAt": "2026-12-21T19:22:00Z"
+  },
+  {
+    "id": "gal-056",
+    "title": "Folded Straight-Leg Denim Collection",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/IMG-20261204-WA0399_4e69668b.jpg",
+    "mediaType": "image",
+    "caption": "Seven-wash stack of crisp straight-cut denim jeans in white, black, muted olive, charcoal, indigo, and blue washes.",
+    "createdAt": "2026-12-21T19:21:00Z"
+  },
+  {
+    "id": "gal-057",
+    "title": "Black Crest Graphic Long-Sleeve Knit Top",
+    "category": "Fashion Wears",
+    "image": "/assets/aistudio/IMG-20261219-WA0225_e721ef8b.jpg",
+    "mediaType": "image",
+    "caption": "Lightweight black long-sleeve knitwear printed with a detailed monochrome heraldic crest graphic.",
+    "createdAt": "2026-12-21T19:20:00Z"
+  },
+  {
     "id": "gal-001",
     "title": "Mesh-Strap Diver Wristwatch",
     "category": "Watches",
